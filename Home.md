@@ -1,4 +1,4 @@
-**### Welcome to the Speedy-Shopper wiki!**
+**Welcome to the Speedy-Shopper wiki!**
 
 ***
 
